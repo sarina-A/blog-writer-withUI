@@ -1,0 +1,47 @@
+{
+  "generatorName": "voiceai-sarthak",
+  "primaryKeyword": "Voice AI",
+  "generatedAt": "2025-12-12",
+  "outputLocation": "outputs/voiceai-sarthak/",
+  "files": [
+    {
+      "name": "01-research.md",
+      "description": "Competitor & keyword research"
+    },
+    {
+      "name": "02-outline.md",
+      "description": "Blog structure and outline"
+    },
+    {
+      "name": "03-blog-content.md",
+      "description": "Main blog content"
+    },
+    {
+      "name": "04-faqs.md",
+      "description": "FAQ section with schema"
+    },
+    {
+      "name": "05-infographic-prompts.md",
+      "description": "Image generation prompts"
+    },
+    {
+      "name": "06-final-blog.md",
+      "description": "Final consolidated blog (ready to publish)"
+    }
+  ],
+  "stats": {
+    "wordCount": 2100,
+    "faqsGenerated": 5,
+    "infographicPrompts": 2,
+    "internalLinksSuggested": 5,
+    "readingTime": "9 minutes"
+  },
+  "keyTopics": [
+    "What is Voice AI and how it works (ASR, NLP, TTS)",
+    "Voice AI vs Traditional IVR comparison",
+    "Key benefits and ROI (90-95% cost reduction, 3-5 month ROI)",
+    "Industry use cases (BFSI, Insurance, Automotive, E-commerce, Healthcare)",
+    "2025 trends (Agentic AI, multimodal integration, emotional intelligence)",
+    "Implementation security, compliance, and best practices"
+  ]
+}

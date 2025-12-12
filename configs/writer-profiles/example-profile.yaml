@@ -1,0 +1,48 @@
+# Writer Profile Configuration
+# This file defines the company, audience, and writing style for blog generation
+
+company:
+  name: "Your Company Name"
+  website: "https://example.com"
+  blogs_repo_url: "https://example.com/blog"  # Used for internal linking suggestions
+  description: "Brief description of your company and what it does"
+
+target_audience:
+  icp: "Describe your ideal customer profile - who are they, what do they do?"
+  pain_points:
+    - "Pain point 1 your audience faces"
+    - "Pain point 2 your audience faces"
+  goals:
+    - "Goal 1 your audience wants to achieve"
+    - "Goal 2 your audience wants to achieve"
+
+writing_style:
+  articles:
+    tone: "professional yet approachable"
+    word_limit: 2000
+    guidelines:
+      - "Use short paragraphs (2-3 sentences max)"
+      - "Include actionable takeaways"
+      - "Use data and examples to support claims"
+      - "Avoid jargon unless necessary for the audience"
+      - "Write in second person (you/your)"
+  faqs:
+    tone: "concise and helpful"
+    word_limit: 150
+    guidelines:
+      - "Answer directly without preamble"
+      - "Keep answers under 150 words"
+      - "Use bullet points for multi-part answers"
+
+seo:
+  search_engine: "Google"  # Google or Bing
+
+infographics:
+  count: 2
+  style: "minimal, clean design with brand colors"
+  instructions: |
+    Generate prompts for nano banana pro (Gemini 3 Pro Image) that:
+    - Use clean, minimal design aesthetic
+    - Include relevant data visualizations
+    - Are optimized for blog embedding (landscape orientation)
+    - Use contrasting colors for readability

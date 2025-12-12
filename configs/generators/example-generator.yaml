@@ -1,0 +1,10 @@
+# Generator Configuration
+# This file links a writer profile to a specific primary keyword for blog generation
+
+writer_profile: "example-profile"  # Name of the profile in configs/writer-profiles/ (without .yaml)
+
+primary_keyword: "your target keyword"  # The main keyword to optimize the blog for
+
+run_mode: "automatic"  # automatic | interactive
+# - automatic: Run all agents sequentially without pauses
+# - interactive: Pause after each agent for user review/approval

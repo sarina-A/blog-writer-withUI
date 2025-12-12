@@ -1,0 +1,38 @@
+company:
+  name: Rezo.ai
+  website: https://www.rezo.ai/
+  blogs_repo_url: https://www.rezo.ai/our-blogs
+  description: |-
+    Rezo is a Unified CX Agentic AI Platform built for enterprises. The company leverages Agentic AI to address every challenge related to Customer Experience (CX), with Automation and Analytics as its core pillars.
+
+    Platform Design
+    Rezo's platform is modular, with components working seamlessly to create agentic processes:
+    • Voice & Digital Bots (Chat/Email): Delivering personalized, human-like interactions, extended via SMS and WhatsApp to close communication loops.
+    • Agent Panel: For cases requiring transfer, agents engage customers with the support of on-demand AI assistance powered by a knowledge bot.
+    • Analytics Suite: Operating in parallel, this provides:
+    • Agent Analytics: Ranking human agents against SOP-driven parameters.
+    • Business Intelligence: Insights such as product affinity and revenue levers.
+    • Customer Analytics: Unified Voice of Customer (VoC), segment insights, sentiment analysis, and more.
+target_audience:
+  icp: "- Company size & scale:\_Mid-market to large enterprises with >100 agent seats\_or >150k monthly customer interactions\_across voice + chat; multi-channel CX ops needing automation + analytics.\n- Industry Focus:\_Automotive/OEMs & dealer networks, BFSI (lending, collections, insurance), E-commerce/marketplaces, Consumer durables, Mobility/logistics, Telecom.\n- Buying triggers:\_Exploding call/chat volumes, rising AHT/abandon rate, QA coverage gaps, compliance needs, legacy IVR modernisation, or CCaaS/CRM refresh.\n\nKey Personas\n- Economic buyers:\_Head of CX / VP Customer Service, COO/Business Head, CMO\_(for revenue ops), CIO/CTO\_\n- Technical gatekeepers:\_Director/Head of Contact Center/Ops, IT Infra/Telephony, Head of Data/Analytics, InfoSec/Compliance.\n- Power users/influencers:\_Contact Center Managers, QA/Training leaders, Collections/Recovery heads, Inside Sales leaders, Product Ops."
+  pain_points:
+    - ""
+  goals:
+    - ""
+writing_style:
+  articles:
+    tone: professional yet approachable
+    word_limit: 2000
+    guidelines:
+      - ""
+  faqs:
+    tone: concise and helpful
+    word_limit: 150
+    guidelines:
+      - need 4-5 FAQs
+seo:
+  search_engine: Google
+infographics:
+  count: 2
+  style: minimal, clean design
+  instructions: ""
