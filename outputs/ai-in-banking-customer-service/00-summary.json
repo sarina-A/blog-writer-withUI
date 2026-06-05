@@ -1,0 +1,29 @@
+{
+  "generatorName": "ai-in-banking-customer-service",
+  "primaryKeyword": "AI in banking customer service",
+  "generatedAt": "2026-01-12",
+  "outputLocation": "outputs/ai-in-banking-customer-service/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1523,
+    "faqsGenerated": 4,
+    "infographicPrompts": 6,
+    "internalLinksSuggested": 5,
+    "readingTime": "6 minutes"
+  },
+  "keyTopics": [
+    "AI adoption statistics in banking (92% adoption rate)",
+    "Key use cases: chatbots, voice AI, fraud detection, loan applications",
+    "ROI and benefits: 68% cost reduction, 3.5x ROI in 18 months",
+    "Implementation challenges: accuracy, trust, data readiness, compliance",
+    "Practical implementation roadmap for enterprise banking",
+    "Multi-channel AI orchestration across voice, chat, email, WhatsApp"
+  ]
+}

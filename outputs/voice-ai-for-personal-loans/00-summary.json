@@ -1,0 +1,29 @@
+{
+  "generatorName": "voice-ai-for-personal-loans",
+  "primaryKeyword": "Voice AI for Personal Loans",
+  "generatedAt": "2026-05-13",
+  "outputLocation": "outputs/voice-ai-for-personal-loans/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1570,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 5,
+    "readingTime": "7 minutes"
+  },
+  "keyTopics": [
+    "What Voice AI for Personal Loans really is and how it differs from IVR",
+    "Why the personal loan funnel is breaking and how voice AI fixes it",
+    "Voice AI across the full personal loan lifecycle: acquisition, KYC, servicing, collections",
+    "Implementation roadmap: use cases, LOS/LMS/CRM integration, human-in-the-loop, compliance and QA",
+    "Voice AI vs traditional IVR for lenders",
+    "What leading lenders will do differently with voice AI over the next 18 months"
+  ]
+}

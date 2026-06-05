@@ -1,0 +1,29 @@
+{
+  "generatorName": "ai-in-customer-service",
+  "primaryKeyword": "ai in customer service",
+  "generatedAt": "2026-02-11",
+  "outputLocation": "outputs/ai-in-customer-service/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1830,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 5,
+    "readingTime": "8 minutes"
+  },
+  "keyTopics": [
+    "AI technologies in customer service (chatbots, NLP, sentiment analysis, intelligent routing)",
+    "Agentic AI and autonomous customer issue resolution",
+    "Human-AI collaboration and the evolving agent role",
+    "Implementation roadmap for enterprise AI deployment",
+    "Customer trust challenges and ethical AI transparency",
+    "Future of proactive and hyper-personalized customer service"
+  ]
+}

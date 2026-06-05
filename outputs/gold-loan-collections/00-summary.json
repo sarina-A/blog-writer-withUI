@@ -1,0 +1,29 @@
+{
+  "generatorName": "gold-loan-collections",
+  "primaryKeyword": "How AI Is Transforming Gold Loan Collections in India",
+  "generatedAt": "2026-04-13",
+  "outputLocation": "outputs/gold-loan-collections/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1830,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 5,
+    "readingTime": "8 minutes"
+  },
+  "keyTopics": [
+    "Gold loan NPA crisis in India and why collections need AI",
+    "Unique challenges of gold loan collections (geography, language, volume, seasonality)",
+    "AI voice bots for multilingual gold loan collection outreach",
+    "Predictive analytics for borrower segmentation and prioritization",
+    "Agentic AI for autonomous end-to-end collection workflows",
+    "RBI compliance automation and phased enterprise implementation"
+  ]
+}

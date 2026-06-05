@@ -1,0 +1,29 @@
+{
+  "generatorName": "chatbots-for-banking",
+  "primaryKeyword": "chatbots in banking",
+  "generatedAt": "2026-01-13",
+  "outputLocation": "outputs/chatbots-for-banking/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1798,
+    "faqsGenerated": 4,
+    "infographicPrompts": 6,
+    "internalLinksSuggested": 5,
+    "readingTime": "8 minutes"
+  },
+  "keyTopics": [
+    "Definition and evolution of banking chatbots",
+    "Benefits: 24/7 availability, cost savings, operational efficiency",
+    "Use cases: account management, transactions, fraud prevention",
+    "Implementation roadmap for enterprises",
+    "Human-AI collaboration strategies",
+    "Future trends: LLMs, voice AI, agentic AI"
+  ]
+}

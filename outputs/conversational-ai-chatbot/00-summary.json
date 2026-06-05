@@ -1,0 +1,29 @@
+{
+  "generatorName": "conversational-ai-chatbot",
+  "primaryKeyword": "conversational ai chatbot",
+  "generatedAt": "2026-02-03",
+  "outputLocation": "outputs/conversational-ai-chatbot/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1782,
+    "faqsGenerated": 3,
+    "infographicPrompts": 6,
+    "internalLinksSuggested": 5,
+    "readingTime": "7 minutes"
+  },
+  "keyTopics": [
+    "What is a conversational AI chatbot and how it differs from traditional chatbots",
+    "Why businesses are adopting conversational AI (market drivers and statistics)",
+    "How conversational AI works (NLP, NLU, machine learning)",
+    "Benefits for customer experience, operations, and employees",
+    "Step-by-step implementation guide for enterprises",
+    "Industry use cases across BFSI, automotive, e-commerce, telecom, and healthcare"
+  ]
+}

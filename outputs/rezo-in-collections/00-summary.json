@@ -1,0 +1,29 @@
+{
+  "generatorName": "rezo-in-collections",
+  "primaryKeyword": "How Rezo AI Achieves 40% Higher Recovery Rates Through Intelligent Automation",
+  "generatedAt": "2026-05-25",
+  "outputLocation": "outputs/rezo-in-collections/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1510,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 5,
+    "readingTime": "7 minutes"
+  },
+  "keyTopics": [
+    "Limitations of human-led debt collections and why recovery curves are flattening",
+    "AI agents that automate omnichannel, multilingual, hyper-personalized engagement plus AI agents that analyse every conversation",
+    "Rezo's 4-step framework: persona building, targeted communication, DPD-specific engagement, omnichannel interaction",
+    "Ideal DPD engagement model mapping borrower intent, outreach intensity, channel mix, and engagement goal per bucket",
+    "Speech analytics for compliance, risk mitigation, SOP adherence, and trend identification",
+    "Five-phase implementation rollout from data foundation to continuous tuning"
+  ]
+}

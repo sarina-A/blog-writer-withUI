@@ -1,0 +1,29 @@
+{
+  "generatorName": "conversational-ai-for-b2b-marketing",
+  "primaryKeyword": "conversational ai for b2b marketing",
+  "generatedAt": "2026-03-13",
+  "outputLocation": "outputs/conversational-ai-for-b2b-marketing/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 2049,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 5,
+    "readingTime": "8 minutes"
+  },
+  "keyTopics": [
+    "Intelligent lead qualification and Agent-Qualified Leads (AQLs)",
+    "24/7 buyer engagement across omnichannel (web, WhatsApp, voice, SMS)",
+    "ABM-powered personalization at scale",
+    "Full-funnel nurturing and mid-funnel re-engagement",
+    "Conversational content distribution",
+    "Post-sale retention, upselling, and agentic AI future"
+  ]
+}

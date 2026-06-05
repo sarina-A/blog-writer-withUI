@@ -1,0 +1,29 @@
+{
+  "generatorName": "conversational-ai-trends",
+  "primaryKeyword": "conversational ai trends",
+  "generatedAt": "2026-03-26",
+  "outputLocation": "outputs/conversational-ai-trends/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1700,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 5,
+    "readingTime": "8 minutes"
+  },
+  "keyTopics": [
+    "Agentic AI replacing traditional chatbots",
+    "Emotional intelligence in AI conversations",
+    "Voice AI as the fastest-growing channel",
+    "Multimodal AI for customer experience",
+    "Hyper-personalization beyond surface-level",
+    "Practical implementation playbook for enterprises"
+  ]
+}

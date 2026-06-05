@@ -1,0 +1,29 @@
+{
+  "generatorName": "call-center-voice-analytics",
+  "primaryKeyword": "Voice Analytics for Contact Centers: How to Turn Every Call into a Revenue Opportunity",
+  "generatedAt": "2026-04-24",
+  "outputLocation": "outputs/call-center-voice-analytics/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1800,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 7,
+    "readingTime": "8 minutes"
+  },
+  "keyTopics": [
+    "Why unheard calls cost revenue (Gartner, PwC data)",
+    "Voice analytics vs speech analytics vs conversation intelligence",
+    "The five-step voice analytics pipeline",
+    "Five revenue levers: intent, upsell, churn save, coaching, cleaner calls",
+    "KPIs that matter across operations, experience, revenue, risk",
+    "30-60-90 day implementation roadmap"
+  ]
+}

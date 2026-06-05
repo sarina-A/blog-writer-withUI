@@ -1,0 +1,29 @@
+{
+  "generatorName": "ai-governance-in-contact-center",
+  "primaryKeyword": "ai governance in contact center",
+  "generatedAt": "2026-04-06",
+  "outputLocation": "outputs/ai-governance-in-contact-center/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1790,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 5,
+    "readingTime": "9 minutes"
+  },
+  "keyTopics": [
+    "AI governance definition and scope for contact centers",
+    "Why contact centers need AI governance now (urgency and risks)",
+    "Five core pillars: data privacy, bias prevention, transparency, human oversight, accountability",
+    "Phased implementation roadmap for AI governance",
+    "How AI governance builds customer trust and business outcomes",
+    "Future of AI governance with agentic AI and multi-agent systems"
+  ]
+}

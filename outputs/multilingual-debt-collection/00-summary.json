@@ -1,0 +1,29 @@
+{
+  "generatorName": "multilingual-debt-collection",
+  "primaryKeyword": "Why Multilingual Debt Collection Is No Longer Optional in 2026",
+  "generatedAt": "2026-06-04",
+  "outputLocation": "outputs/multilingual-debt-collection/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1795,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 5,
+    "readingTime": "8 minutes"
+  },
+  "keyTopics": [
+    "Three converging forces driving multilingual debt collection in 2026",
+    "What multilingual debt collection means beyond translation",
+    "Economic cost of English-only collections in tier-2 and tier-3 markets",
+    "RBI Responsible Business Conduct (Second Amendment) Directions 2026 and vicarious liability",
+    "AI voice agents reaching native fluency across 10+ Indian languages",
+    "Six-phase implementation roadmap for rolling out multilingual collections"
+  ]
+}

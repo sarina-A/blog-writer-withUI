@@ -1,0 +1,29 @@
+{
+  "generatorName": "first-call-resolution",
+  "primaryKeyword": "how to improve first call resolution",
+  "generatedAt": "2026-02-04",
+  "outputLocation": "outputs/first-call-resolution/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1752,
+    "faqsGenerated": 3,
+    "infographicPrompts": 6,
+    "internalLinksSuggested": 5,
+    "readingTime": "7 minutes"
+  },
+  "keyTopics": [
+    "Why FCR is the most important contact center metric with $286K savings per 1% improvement",
+    "Industry FCR benchmarks: 70% average, 80%+ world-class (only 5% achieve this)",
+    "How to measure FCR correctly: internal vs external methods",
+    "Six root causes of low first call resolution",
+    "7 proven strategies to improve FCR including intelligent routing and agent empowerment",
+    "How AI transforms FCR with real-time agent assist and conversation analytics"
+  ]
+}

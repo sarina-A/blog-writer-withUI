@@ -1,0 +1,42 @@
+company:
+  name: Rezo AI
+  website: https://www.rezo.ai/
+  blogs_repo_url: https://www.rezo.ai/our-blogs
+  description: Rezo.ai is a Unified CX Agentic AI Platform for Enterprises that empowers businesses to reimagine customer interactions. From autonomous voice-first bots to intelligent QA and analytics, our solutions are designed to think, decide, and act – making it seamless to manage every interaction across Voice, Chat, Email, and WhatsApp in one platform. Today, we handle 35+ lakh calls daily with 2x connect rates compared to traditional call centers, powering CX for 20+ leading enterprises including Maruti Suzuki, L&T Financial Services, Spinny, USHA, and LivGuard.
+target_audience:
+  icp: "- Company size & scale:\_Mid-market to large enterprises with >100 agent seats\_or >150k monthly customer interactions\_across voice + chat; multi-channel CX ops needing automation + analytics.\n- Industry Focus:\_Automotive/OEMs & dealer networks, BFSI (lending, collections, insurance), E-commerce/marketplaces, Consumer durables, Mobility/logistics, Telecom.\n- Buying triggers:\_Exploding call/chat volumes, rising AHT/abandon rate, QA coverage gaps, compliance needs, legacy IVR modernisation, or CCaaS/CRM refresh.\n\nKey Personas\n- Economic buyers:\_Head of CX / VP Customer Service, COO/Business Head, CMO\_(for revenue ops), CIO/CTO\_\n- Technical gatekeepers:\_Director/Head of Contact Center/Ops, IT Infra/Telephony, Head of Data/Analytics, InfoSec/Compliance.\n- Power users/influencers:\_Contact Center Managers, QA/Training leaders, Collections/Recovery heads, Inside Sales leaders, Product Ops."
+  pain_points:
+    - ""
+  goals:
+    - get the blog to rank on google and other search engines
+writing_style:
+  articles:
+    tone: professional yet approachable
+    word_limit: 1800
+    guidelines:
+      - do not use em dashes
+      - humanise the article
+      - add in an implementation section where possible
+      - write in adherence to rezo ai's existing blogs
+      - cite only from reputed sources like Gartner, McKinsey, Forrester, Deloitte, PwC, Salesforce, Zendesk, HubSpot, IBM, Infosys, KPMG, Forbes
+      - do not mention roi and costing as an individual section
+      - do not cite from sources that are directed competitors to rezo ai (i.e., mid level companies that are mainly focusing on AI voice bots like sprinklr, yellow ai and the likes of it)
+      - keep the article more conversational, give headlines like Whys, Hows, Whats, etc
+      - ensure that the articles you are citing from are current updated and live articles
+      - make sure to include the link of the citation article
+  faqs:
+    tone: concise and helpful
+    word_limit: 50
+    guidelines:
+      - generate 3 faqs
+      - pick FAQs from people also ask section
+      - make sure the faqs are distinct and not what is already talked about in the article
+      - make sure the FAQs are questions featured on google's people also ask section
+seo:
+  search_engine: Google
+infographics:
+  count: 10
+  style: minimal, clean design
+  instructions: |
+    do not give any absolute design parameters like colors or fonts
+    infographics should relate to the article content

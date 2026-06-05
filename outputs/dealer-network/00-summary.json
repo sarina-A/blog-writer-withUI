@@ -1,0 +1,29 @@
+{
+  "generatorName": "dealer-network",
+  "primaryKeyword": "Managing 1,000+ Dealers? How Rezo AI Automates Support at Scale",
+  "generatedAt": "2026-05-08",
+  "outputLocation": "outputs/dealer-network/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1790,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 5,
+    "readingTime": "8 minutes"
+  },
+  "keyTopics": [
+    "Why dealer networks break past a few hundred rooftops (the weakest-rooftop effect)",
+    "Why traditional audits, SOPs, and mystery-shopper QA do not scale",
+    "How agentic AI changes the OEM-dealer operating model",
+    "The four-layer network-wide support stack (front door, agent assist, QA, orchestration)",
+    "How Rezo AI operationalises support across 1,000+ dealer rooftops",
+    "A 90-day implementation roadmap for OEMs"
+  ]
+}

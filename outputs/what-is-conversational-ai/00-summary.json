@@ -1,0 +1,29 @@
+{
+  "generatorName": "what-is-conversational-ai",
+  "primaryKeyword": "what is conversational ai",
+  "generatedAt": "2026-03-11",
+  "outputLocation": "outputs/what-is-conversational-ai/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1795,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 5,
+    "readingTime": "8 minutes"
+  },
+  "keyTopics": [
+    "What is conversational AI and how it works (NLP, NLU, NLG, ML)",
+    "Why enterprises are adopting conversational AI at scale",
+    "Industry use cases across BFSI, e-commerce, healthcare, automotive, and telecom",
+    "Conversational AI vs chatbots vs generative AI vs agentic AI",
+    "Five-step implementation roadmap for enterprises",
+    "The future of conversational AI and proactive customer engagement"
+  ]
+}

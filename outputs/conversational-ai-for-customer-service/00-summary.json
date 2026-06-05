@@ -1,0 +1,29 @@
+{
+  "generatorName": "conversational-ai-for-customer-service",
+  "primaryKeyword": "conversational ai for customer service",
+  "generatedAt": "2026-03-02",
+  "outputLocation": "outputs/conversational-ai-for-customer-service/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1810,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 6,
+    "readingTime": "8 minutes"
+  },
+  "keyTopics": [
+    "What is conversational AI for customer service",
+    "Why conversational AI matters now for contact centers",
+    "How conversational AI works across voice and chat channels",
+    "Agentic AI and its impact on customer service",
+    "Six-phase implementation roadmap for enterprises",
+    "Future trends including machine customers and channel consolidation"
+  ]
+}

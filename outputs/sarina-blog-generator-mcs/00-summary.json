@@ -1,0 +1,47 @@
+{
+  "generatorName": "sarina-blog-generator-mcs",
+  "primaryKeyword": "Multilingual Customer Support",
+  "generatedAt": "2025-12-12",
+  "outputLocation": "outputs/sarina-blog-generator-mcs/",
+  "files": [
+    {
+      "name": "01-research.md",
+      "description": "Competitor & keyword research"
+    },
+    {
+      "name": "02-outline.md",
+      "description": "Blog structure and outline"
+    },
+    {
+      "name": "03-blog-content.md",
+      "description": "Main blog content"
+    },
+    {
+      "name": "04-faqs.md",
+      "description": "FAQ section with schema"
+    },
+    {
+      "name": "05-infographic-prompts.md",
+      "description": "Image generation prompts"
+    },
+    {
+      "name": "06-final-blog.md",
+      "description": "Final consolidated blog (ready to publish)"
+    }
+  ],
+  "stats": {
+    "wordCount": 1850,
+    "faqsGenerated": 3,
+    "infographicPrompts": 0,
+    "internalLinksSuggested": 5,
+    "readingTime": "8 minutes"
+  },
+  "keyTopics": [
+    "What is Multilingual Customer Support and why it matters",
+    "Key benefits: customer experience and operational efficiency",
+    "Common implementation challenges and solutions",
+    "How AI is transforming multilingual support (voice & chatbots)",
+    "Best practices for enterprise multilingual support",
+    "Phased implementation approach for contact centers"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "generatorName": "voice-of-customer",
+  "primaryKeyword": "voice of customer analysis",
+  "generatedAt": "2026-02-04",
+  "outputLocation": "outputs/voice-of-customer/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1642,
+    "faqsGenerated": 3,
+    "infographicPrompts": 6,
+    "internalLinksSuggested": 5,
+    "readingTime": "7 minutes"
+  },
+  "keyTopics": [
+    "What is voice of customer analysis and how it differs from simple feedback",
+    "Why 96% of customer feedback goes unanalyzed in most businesses",
+    "Key analytical techniques: sentiment, thematic, and predictive analytics",
+    "Step-by-step implementation framework for enterprises",
+    "How AI transforms VoC from reactive surveys to proactive intelligence",
+    "Business impact statistics from Gartner, Forrester, Bain & Deloitte"
+  ]
+}

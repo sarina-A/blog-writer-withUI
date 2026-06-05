@@ -1,0 +1,29 @@
+{
+  "generatorName": "agentic-ai-for-customer-retention",
+  "primaryKeyword": "customer retention",
+  "generatedAt": "2025-12-16",
+  "outputLocation": "outputs/agentic-ai-for-customer-retention/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1620,
+    "faqsGenerated": 4,
+    "infographicPrompts": 6,
+    "internalLinksSuggested": 5,
+    "readingTime": "7 minutes"
+  },
+  "keyTopics": [
+    "Customer retention economics and ROI",
+    "AI transformation in retention strategies",
+    "Predictive analytics for churn prevention",
+    "Hyper-personalization at scale with AI",
+    "Multi-channel proactive engagement",
+    "Implementation roadmap for AI retention"
+  ]
+}

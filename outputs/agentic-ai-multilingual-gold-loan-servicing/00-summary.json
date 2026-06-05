@@ -1,0 +1,29 @@
+{
+  "generatorName": "agentic-ai-multilingual-gold-loan-servicing",
+  "primaryKeyword": "How Agentic AI Is Transforming Multilingual Gold Loan Servicing for Regional Lenders",
+  "generatedAt": "2026-04-22",
+  "outputLocation": "outputs/agentic-ai-multilingual-gold-loan-servicing/",
+  "files": [
+    { "name": "01-research.md", "description": "Competitor & keyword research" },
+    { "name": "02-outline.md", "description": "Blog structure and outline" },
+    { "name": "03-blog-content.md", "description": "Main blog content" },
+    { "name": "04-faqs.md", "description": "FAQ section with schema" },
+    { "name": "05-infographic-prompts.md", "description": "Image generation prompts" },
+    { "name": "06-final-blog.md", "description": "Final consolidated blog (ready to publish)" }
+  ],
+  "stats": {
+    "wordCount": 1800,
+    "faqsGenerated": 3,
+    "infographicPrompts": 10,
+    "internalLinksSuggested": 5,
+    "readingTime": "9 minutes"
+  },
+  "keyTopics": [
+    "The state of India's gold loan market and the multilingual servicing gap for regional lenders",
+    "What agentic AI is and how it differs from traditional IVR and rule-based chatbots in gold loan servicing",
+    "End-to-end multilingual gold loan servicing lifecycle from onboarding to auction notice",
+    "Vernacular depth, dialect handling, and code-mixed speech for Indian borrowers",
+    "RBI and Fair Practices Code alignment for AI-driven gold loan customer outreach",
+    "Phased rollout of multilingual agentic AI for regional NBFCs, SFBs, and co-operative banks"
+  ]
+}
